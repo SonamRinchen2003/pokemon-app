@@ -71,7 +71,7 @@ export default function App() {
 
     setDetailLoading(true)
     setError(null)
-    fetch(`https://pokeapi.co/api/v2/pokemon/${selectedName}`)
+    fetch(`https://pokeapi.co/api/v2/pokemon/pikachu`)
       .then((res) => res.json())
       .then((data) => setDetail(data))
       .catch(() => setError('Unable to load Pokémon details.'))
